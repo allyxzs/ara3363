@@ -1,0 +1,10 @@
+name: ara3363
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Powers & Roots Challenge Generator — generates deterministic powers challenges with score, time budget and a seed target (ARA 3363, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3363:
+    main: src/main.cr
