@@ -1,0 +1,33 @@
+{
+ "n": 3363,
+ "name": "Powers & Roots Challenge Generator",
+ "function": "generates deterministic powers challenges with score, time budget and a seed target",
+ "palette": "#f472b6",
+ "layout": "grid",
+ "port": 33630,
+ "defaults": [
+  7.0,
+  3.0,
+  10.0,
+  2.0
+ ],
+ "result": [
+  792.0,
+  300.0,
+  20.0,
+  15.0
+ ],
+ "inputs": [
+  "Seed (any number)",
+  "Difficulty (1-5)",
+  "Questions",
+  "Minutes per question"
+ ],
+ "outputs": [
+  "Seed target",
+  "Max score",
+  "Time budget (min)",
+  "Points per minute"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 92 L52 40 L70 76 L92 24\" fill=\"none\" stroke=\"#f472b6\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}
